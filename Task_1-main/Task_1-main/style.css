@@ -1,0 +1,33 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background-color: #f0f0f0;
+  padding-top: 50px;
+}
+
+.traffic-light {
+  width: 100px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #222;
+  border-radius: 10px;
+}
+
+.light {
+  width: 60px;
+  height: 60px;
+  margin: 15px auto;
+  border-radius: 50%;
+  background-color: #555;
+  transition: background-color 0.5s;
+}
+
+.red.on { background-color: red; }
+.yellow.on { background-color: yellow; }
+.green.on { background-color: green; }
+
+button {
+  padding: 10px 20px;
+  margin-top: 20px;
+  font-size: 16px;
+}

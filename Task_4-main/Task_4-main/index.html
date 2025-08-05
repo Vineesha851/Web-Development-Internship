@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vineesha Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>My Developer Projects</h1>
+    <nav>
+      <button onclick="showSection('portfolio')">Portfolio</button>
+      <button onclick="showSection('todo')">To-Do App</button>
+      <button onclick="showSection('products')">Products</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="content-section active">
+      <h2>👩‍💻 About Me</h2>
+      <div class="card colorful">
+        <h3>👩‍💻 About Me</h3>
+        <p>Hello! I'm Vineesha, a passionate web developer with experience in creating interactive and responsive web applications.</p>
+        <p><strong>Skills:</strong></p>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>Git & GitHub</li>
+        </ul>
+      </div>
+
+      <div class="project-grid">
+        <div class="card colorful">
+          <h4>🚦 Traffic Light Simulator</h4>
+          <p>A fun web app simulating traffic light behavior using JavaScript and setInterval().</p>
+        </div>
+        <div class="card colorful">
+          <h4>🏨 Hotel Contact Form</h4>
+          <p>HTML and CSS styled contact form for hotel inquiries, including email input validation.</p>
+        </div>
+        <div class="card colorful">
+          <h4>🌐 Portfolio Website</h4>
+          <p>My personal portfolio showcasing projects, skills, and contact information.</p>
+        </div>
+        <div class="card colorful">
+          <h4>🧠 Interactive Quiz App</h4>
+          <p>A JavaScript-powered quiz app with real-time scoring and multiple-choice logic.</p>
+        </div>
+        <div class="card colorful">
+          <h4>😂 Random Joke Generator</h4>
+          <p>A lighthearted web page that displays a new programming joke on each refresh.</p>
+        </div>
+      </div>
+
+      <div class="card colorful">
+        <h3>📬 Contact</h3>
+        <p><strong>Email:</strong> <a href="mailto:vineesharendla@gmail.com">vineesharendla@gmail.com</a></p>
+        <p><strong>Phone:</strong> +123-456-7890</p>
+      </div>
+    </section>
+
+    <!-- To-Do Section -->
+    <section id="todo" class="content-section hidden">
+      <h2>To-Do List App</h2>
+      <input type="text" id="todo-input" placeholder="Add a task..." />
+      <button onclick="addTodo()">Add</button>
+      <ul id="todo-list"></ul>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="content-section hidden">
+      <h2>Product Listing</h2>
+      <div class="filters">
+        <select id="category-filter" onchange="filterProducts()">
+          <option value="all">All Categories</option>
+          <option value="books">Books</option>
+          <option value="tech">Tech</option>
+        </select>
+        <select id="sort-by" onchange="sortProducts()">
+          <option value="default">Sort by</option>
+          <option value="price">Price</option>
+          <option value="rating">Rating</option>
+        </select>
+      </div>
+      <div id="product-list" class="product-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
